@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "career-agent-local"
+version = "0.3.0"
+description = "Local-first, evidence-gated career research with an offline portfolio demo"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+ui = ["cryptography>=46", "defusedxml>=0.7.1", "pypdf>=6,<8", "tzdata", "streamlit>=1.45,<2", "pandas>=2.1,<4"]
+
+[project.scripts]
+career-agent = "career_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["career_agent*"]

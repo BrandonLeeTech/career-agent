@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "profile_context_hash": "c02a0aa62a5ab9ab9e69fd79331726882d32de60cae734f0ba299d7960a41561",
+  "notice": "ALL VALUES SYNTHETIC. Reference only; do not import as live evidence. Export a current private template instead.",
+  "jobs": [
+    {
+      "key": "demo:synthetic:101",
+      "content_hash": "5ce985168776b0396ac86c71261e094197cec460958fb59c6379122ac17cac6f",
+      "title": "SDET",
+      "url": "https://careers.example.test/synthetic/101",
+      "facts": {
+        "engineering_role": {
+          "value": true,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        },
+        "location_eligible": {
+          "value": true,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        },
+        "degree_eligible": {
+          "value": true,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        },
+        "experience_eligible": {
+          "value": true,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        },
+        "non_gambling": {
+          "value": true,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        },
+        "remote_taiwan": {
+          "value": true,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        },
+        "employment_confirmed": {
+          "value": true,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        },
+        "headcount": {
+          "value": 600,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        },
+        "headcount_scope": {
+          "value": "actual_employer_global",
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        },
+        "own_product": {
+          "value": true,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        },
+        "international_company": {
+          "value": true,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        },
+        "strong_tech_growth": {
+          "value": true,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        },
+        "reliable_business": {
+          "value": true,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        },
+        "mid_size_exception": {
+          "value": true,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        },
+        "closed": {
+          "value": false,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Fictional evidence for offline demonstration only."
+        }
+      },
+      "salary": {
+        "currency": "TWD",
+        "annual_guaranteed_min": 1440000,
+        "monthly_base_min": null,
+        "guaranteed_months": null,
+        "guaranteed_bonus": 0,
+        "fx_to_target": null,
+        "fx_checked_on": null,
+        "fx_source_url": null,
+        "source_url": "https://careers.example.test/synthetic/101",
+        "checked_on": "2026-01-15",
+        "note": "Fictional guaranteed-cash figure for tests; no real employer promise.",
+        "market_estimate": null,
+        "negotiation_target": null,
+        "variable_bonus": null,
+        "equity_crypto": null
+      },
+      "scores": {
+        "technical": {
+          "value": 85,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Synthetic technical assessment, not employer evidence."
+        },
+        "industry": {
+          "value": 85,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Synthetic industry assessment, not employer evidence."
+        },
+        "culture": {
+          "value": 85,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Synthetic culture assessment, not employer evidence."
+        },
+        "salary": {
+          "value": 85,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Synthetic salary assessment, not employer evidence."
+        },
+        "commute": {
+          "value": 85,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Synthetic commute assessment, not employer evidence."
+        },
+        "governance": {
+          "value": 85,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Synthetic governance assessment, not employer evidence."
+        },
+        "stability": {
+          "value": 85,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Synthetic stability assessment, not employer evidence."
+        },
+        "product": {
+          "value": 85,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Synthetic product assessment, not employer evidence."
+        }
+      },
+      "remote_scores": {
+        "fit": {
+          "value": 85,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Synthetic independent remote assessment."
+        },
+        "guaranteed_cash": {
+          "value": 85,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Synthetic independent remote assessment."
+        },
+        "taiwan_employment": {
+          "value": 85,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Synthetic independent remote assessment."
+        },
+        "growth": {
+          "value": 85,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Synthetic independent remote assessment."
+        },
+        "stability": {
+          "value": 85,
+          "source_url": "https://careers.example.test/synthetic/101",
+          "checked_on": "2026-01-15",
+          "note": "Synthetic independent remote assessment."
+        }
+      },
+      "career_ceiling": {
+        "value": 88,
+        "source_url": "https://careers.example.test/synthetic/101",
+        "checked_on": "2026-01-15",
+        "note": "Synthetic platform ownership estimate; no interview/advancement guarantee."
+      },
+      "hiring_difficulty": {
+        "value": 77,
+        "source_url": "https://careers.example.test/synthetic/101",
+        "checked_on": "2026-01-15",
+        "note": "Synthetic platform ownership estimate; no interview/advancement guarantee."
+      },
+      "company_attraction": "Demo: product engineering focus",
+      "personal_fit": "Demo: matching Python/CI experience",
+      "hiring_feasibility": "Demo: review SQL and system fundamentals; no probability estimated",
+      "metadata": {
+        "product": "Synthetic developer tooling",
+        "stock_ticker": null,
+        "headcount_year": null,
+        "registered_capital": null,
+        "paid_in_capital": null,
+        "employing_entity": "Fictional employer",
+        "employment_method": null,
+        "degree_requirement": "Synthetic: bachelor's or equivalent experience",
+        "equivalent_experience": null,
+        "school_preference": "Not specified",
+        "math_degree_impact": null,
+        "years_requirement": null,
+        "commute": null,
+        "work_hours_reviews": null,
+        "competition": null,
+        "gambling_level": "unknown",
+        "gambling_product_evidence": null,
+        "live_coding": "unconfirmed",
+        "english": "unconfirmed",
+        "sql_test": "unconfirmed",
+        "take_home": "unconfirmed",
+        "system_design": "unconfirmed",
+        "likely_blocker": "Synthetic SQL/API concurrency exercise",
+        "next_action": "Inspect the sample evidence and tests; do not apply to fictional jobs"
+      },
+      "profile_context_hash": "c02a0aa62a5ab9ab9e69fd79331726882d32de60cae734f0ba299d7960a41561"
+    }
+  ]
+}

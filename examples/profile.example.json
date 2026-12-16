@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "roles": [
+      "SDET",
+      "Test Platform",
+      "QA Automation"
+    ],
+    "skills": [
+      "Python",
+      "Docker",
+      "Playwright"
+    ],
+    "years_experience": 4,
+    "regions": [
+      "Taipei",
+      "New Taipei",
+      "Taiwan remote"
+    ]
+  },
+  "policy": {
+    "timezone": "Asia/Taipei",
+    "currency": "TWD",
+    "min_annual_cash": 1200000,
+    "min_score": 70,
+    "max_companies": 20,
+    "min_headcount": 300,
+    "allow_mid_size_exception": true,
+    "allow_small_remote_exception": true,
+    "review_max_age_days": 30,
+    "watch_days": 7,
+    "salary_policy": "verified_only"
+  },
+  "sources": [],
+  "ai": {
+    "provider": "mock",
+    "model": null
+  },
+  "notifications": {
+    "enabled": false
+  }
+}
